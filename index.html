@@ -127,7 +127,7 @@
   <!-- Professional Summary -->
   <div class="section-title">Professional Summary</div>
   <div class="summary-content">
-    Senior HPC &amp; AI Systems Engineer with 14+ years of production experience across tier-one supercomputing infrastructure, parallel storage architectures, and distributed scientific AI acceleration. Leads system maintenance and operations for Taiwan's 6th-Generation Supercomputing Cluster at the Central Weather Administration (CWA), consistently maintaining 99% operational availability. Expert in diagnosing extreme-scale I/O and communication bottlenecks (Lustre/FEFS, InfiniBand/Tofu), orchestrating heterogeneous GPU/CPU clusters (Slurm, PBS, PJM), and tuning foundation models across CUDA, HIP, C++, and Fortran.
+    Senior HPC &amp; AI Systems Engineer with over 14 years of HPC / weather-supercomputing related experience. Operate and maintain Taiwan's 6th-Generation Supercomputing Cluster (Fujitsu FX1000, A64FX) at the Central Weather Administration (CWA), consistently maintaining 99% operational availability, and supervise and mentor a 4-person on-site HPC team (since May 2026). Hands-on with batch managers (Slurm, PBS, PJM, Fujitsu TCS), parallel file systems (Lustre, FEFS, WekaFS), InfiniBand/Tofu I/O and communication bottlenecks, and running and accelerating weather applications (WRF, GFS, WISSDOM) on CPU and GPU systems. Developed a multi-agent AI system for HPC / Kubernetes operations and automate repetitive cluster operations.
   </div>
 
   <!-- Technical Skills -->
@@ -135,9 +135,9 @@
   <div class="skills-list">
     <div class="skill-item"><strong>Parallel Storage &amp; Systems I/O:</strong> WEKA (WekaFS on Red Hat OpenShift), Lustre, Fujitsu Exabyte File System (FEFS), DAOS, Storage Fragmentation Modeling (G/G/c, Fork-Join), I/O Latency Diagnostics &amp; Striping Optimization.</div>
     <div class="skill-item"><strong>Infrastructure, Cloud &amp; MLOps:</strong> Red Hat OpenShift, Kubernetes, Apptainer/Singularity, Docker, Spack, Linux/UNIX Administration (RHEL 8 in production, CentOS; Rocky Linux 10 for personal use), Bash.</div>
-    <div class="skill-item"><strong>HPC Cluster Orchestration:</strong> Slurm, Fujitsu PJM, PBS, MPI (OpenMPI), Topology-Aware Scheduling, NUMA/Socket Pinning, InfiniBand (troubleshooting with ibstat, ibdiagnet, iblinkinfo), Tofu Interconnect.</div>
-    <div class="skill-item"><strong>Accelerated Computing &amp; AI:</strong> PyTorch, HIP, CUDA, ROCm, GPGPU Parallel Computing, Distributed Training (FSDP, DDP), NVIDIA PhysicsNeMo (CorrDiff), FourCastNet, Kernel Profiling (<code>rocprof</code>, <code>Omnitrace</code>, <code>torch.profiler</code>).</div>
-    <div class="skill-item"><strong>Programming &amp; Data:</strong> Python, Modern Fortran, C/C++, SQL (MySQL, PostgreSQL), PHP, Large-Scale Data Analysis &amp; Error Assessment.</div>
+    <div class="skill-item"><strong>HPC Cluster Orchestration:</strong> Slurm, Fujitsu PJM, Fujitsu Technical Computing Suite (TCS) scheduler, PBS, MPI (OpenMPI), Topology-Aware Scheduling, NUMA/Socket Pinning, InfiniBand (troubleshooting with ibstat, ibdiagnet, iblinkinfo), Tofu Interconnect.</div>
+    <div class="skill-item"><strong>Accelerated Computing &amp; AI:</strong> PyTorch, CUDA, ROCm, GPGPU Parallel Computing, Distributed Training (FSDP, DDP), NVIDIA PhysicsNeMo (CorrDiff), FourCastNet, Kernel Profiling (<code>rocprof</code>, <code>Omnitrace</code>, <code>torch.profiler</code>).</div>
+    <div class="skill-item"><strong>Programming &amp; Data:</strong> Python, Modern Fortran, C/C++, SQL (MySQL, PostgreSQL), PHP, Large-Scale Data Analysis &amp; Error Assessment. Weather applications: WRF, GFS, RWRF, WEPS, WISSDOM.</div>
     <div class="skill-item"><strong>Compilers &amp; Math Libraries:</strong> GNU compiler toolchain (GCC, gfortran; self-installed), Fujitsu frt, NVHPC (nvfortran), amdflang (ROCm), OpenMP target offload; SSL2, BLAS/LAPACK, FFTW, cuBLAS.</div>
     <div class="skill-item"><strong>CPU Performance:</strong> SVE vectorization tuning, assembly inspection, register- and cache-level performance analysis.</div>
   </div>
@@ -155,16 +155,18 @@
       <span class="exp-dates">Jan 2022 – Present</span>
     </div>
     <ul class="bullet-list">
-      <li>Lead a 4-person on-site maintenance team supporting CWA HPC operations, covering incident response, FEFS/Lustre quota and capacity management, and scheduled maintenance.</li>
-      <li>Maintain CWA's 6th-Gen Supercomputing System and its mission-critical SLAs, sustaining <strong>99% operational availability</strong> for national real-time numerical weather prediction.</li>
-      <li>Lead development and scaling of distributed AI pipelines for generative downscaling (PhysicsNeMo CorrDiff) and atmospheric foundation models (FourCastNet), achieving <strong>3.8x throughput speedup</strong> and maintaining <strong>&gt;85% multi-GPU scaling efficiency</strong>.</li>
+      <li>Operate and maintain CWA's 6th-Gen Supercomputing System (Fujitsu FX1000, A64FX CPU) since Jan 2022, sustaining <strong>99% operational availability</strong> for national real-time numerical weather prediction.</li>
+      <li>Supervise and mentor a 4-person on-site HPC team (since May 2026) at the customer site (CWA), covering incident response, FEFS/Lustre quota and capacity management, and scheduled maintenance.</li>
+      <li>Automated repeatable cluster health monitoring and analytics procedures on the FX1000 supercomputer, eliminating <strong>80%</strong> of manual overhead while executing resource phased re-entry policies during severe I/O load.</li>
+      <li>Developed a multi-agent AI system for HPC / Kubernetes operations, entered in the East Asia Customer Zero Award 2026 organized by Fujitsu.</li>
+      <li>Manage the Fuji Cluster, an NVIDIA A100 GPU cluster scheduled with Fujitsu Technical Computing Suite (TCS); administer RHEL 8 production systems and troubleshoot InfiniBand issues using ibstat, ibdiagnet and iblinkinfo.</li>
+      <li>Led the build of Spack-stack environments with GCC on the Arm-based FX1000 (A64FX) to install JCSDA's JEDI (mpas-bundle) for CWA, and fixed a large-message MPI allReduce failure.</li>
       <li>Diagnosed and eliminated critical I/O latency bottlenecks across petascale Lustre and FEFS environments; developed mathematical queuing models (G/G/c and Fork-Join) for storage fragmentation that recovered throughput by <strong>42%</strong> and cut checkpoint latency by <strong>30%</strong>.</li>
       <li>Helped configure static PersistentVolumes backed by WekaFS on Red Hat OpenShift (OCP), enabling containerized workloads to mount the WEKA file system.</li>
+      <li>Led international technology transfer with Fujitsu Japan HQ for supercomputer deployment and localization, authoring technical guides and delivering technical training to <strong>60+</strong> engineers.</li>
       <li>Optimized mission-critical numerical models (GFS, WRF) through code parallelization and workflow re-engineering, reducing core runtime by <strong>35%</strong> for real-time typhoon forecasting operations.</li>
-      <li>Automated cluster health monitoring and analytics on the FX1000 supercomputer, eliminating <strong>80%</strong> of manual overhead while executing resource phased re-entry policies during severe I/O load.</li>
-      <li>Led the build of Spack-stack environments with GCC on the Arm-based FX1000 (A64FX) to install JCSDA's JEDI (mpas-bundle) for CWA, and fixed a large-message MPI allReduce failure.</li>
-      <li>Led international technology transfer with Fujitsu Japan HQ for supercomputer deployment and localization, authoring comprehensive technical guides and delivering technical training to <strong>60+</strong> engineers.</li>
-      <li>Accelerated WISSDOM 9.6.2 with NVHPC 23.1 on two NVIDIA A100 GPUs, reducing wall-clock time by 6.2x.</li>
+      <li>GPU-accelerated WISSDOM 9.6.2 with NVHPC 23.1 (NVIDIA HPC compilers) on two NVIDIA A100 GPUs (Oct 2026), running <strong>6.2x</strong> faster in wall-clock time than the unoptimized baseline.</li>
+      <li>Lead development and scaling of distributed AI pipelines for generative downscaling (PhysicsNeMo CorrDiff) and atmospheric foundation models (FourCastNet), achieving <strong>3.8x throughput speedup</strong> and maintaining <strong>&gt;85% multi-GPU scaling efficiency</strong>.</li>
     </ul>
   </div>
 
@@ -189,9 +191,10 @@
     </div>
     <div class="exp-sub">
       <span class="exp-role">Assistant Researcher</span>
-      <span class="exp-dates">Nov 2015 – Jan 2020</span>
+      <span class="exp-dates">Aug 2012 – Dec 2019</span>
     </div>
     <ul class="bullet-list">
+      <li>Stationed at CWA on NCU-contracted projects, concurrently pursuing Ph.D. studies (2012–2014).</li>
       <li>Maintained and optimized the CWA Global Forecast Data Assimilation System and Next-Generation Ensemble Typhoon Prediction System.</li>
       <li>Parallelized high-dimensional atmospheric data processing pipelines, optimizing matrix operations, MPI collective communication, and NetCDF/HDF5 I/O routines on distributed clusters.</li>
     </ul>
@@ -207,33 +210,8 @@
       <span class="exp-dates">Mar 2015 – Oct 2015</span>
     </div>
     <ul class="bullet-list">
-      <li>Invited to work on-site at NOAA/NCEP/EMC while retaining my National Central University position, focusing on the Global Data Assimilation System (GSI).</li>
+      <li>Invited to work on-site at NOAA/NCEP/EMC while retaining a National Central University position, focusing on the Global Data Assimilation System (GDAS) and its GSI (Gridpoint Statistical Interpolation) analysis.</li>
     </ul>
-  </div>
-
-  <div class="exp-item">
-    <div class="exp-header">
-      <span class="company-name">National Central University (NCU)</span>
-      <span class="exp-location">Taoyuan, Taiwan</span>
-    </div>
-    <div class="exp-sub">
-      <span class="exp-role">Assistant Scientist</span>
-      <span class="exp-dates">Aug 2012 – Feb 2015</span>
-    </div>
-    <ul class="bullet-list">
-      <li>Stationed at CWA on NCU-contracted projects, concurrently pursuing Ph.D. studies (2012–2014).</li>
-    </ul>
-  </div>
-
-  <div class="exp-item">
-    <div class="exp-header">
-      <span class="company-name">National Central University (NCU)</span>
-      <span class="exp-location">Taipei, Taiwan</span>
-    </div>
-    <div class="exp-sub">
-      <span class="exp-role">Assistant Scientist</span>
-      <span class="exp-dates">Aug 2010 – Jul 2011</span>
-    </div>
   </div>
 
   <!-- Selected Projects -->
@@ -278,13 +256,13 @@
         "Professional Summary", "Technical Skills", "Professional Experience",
         "Selected Projects &amp; Open Source", "Patents, Publications &amp; Honors", "Education"
       ],
-      summary: "Senior HPC &amp; AI Systems Engineer with 14+ years of production experience across tier-one supercomputing infrastructure, parallel storage architectures, and distributed scientific AI acceleration. Leads system maintenance and operations for Taiwan's 6th-Generation Supercomputing Cluster at the Central Weather Administration (CWA), consistently maintaining 99% operational availability. Expert in diagnosing extreme-scale I/O and communication bottlenecks (Lustre/FEFS, InfiniBand/Tofu), orchestrating heterogeneous GPU/CPU clusters (Slurm, PBS, PJM), and tuning foundation models across CUDA, HIP, C++, and Fortran.",
+      summary: "Senior HPC &amp; AI Systems Engineer with over 14 years of HPC / weather-supercomputing related experience. Operate and maintain Taiwan's 6th-Generation Supercomputing Cluster (Fujitsu FX1000, A64FX) at the Central Weather Administration (CWA), consistently maintaining 99% operational availability, and supervise and mentor a 4-person on-site HPC team (since May 2026). Hands-on with batch managers (Slurm, PBS, PJM, Fujitsu TCS), parallel file systems (Lustre, FEFS, WekaFS), InfiniBand/Tofu I/O and communication bottlenecks, and running and accelerating weather applications (WRF, GFS, WISSDOM) on CPU and GPU systems. Developed a multi-agent AI system for HPC / Kubernetes operations and automate repetitive cluster operations.",
       skills: [
         "<strong>Parallel Storage &amp; Systems I/O:</strong> WEKA (WekaFS on Red Hat OpenShift), Lustre, Fujitsu Exabyte File System (FEFS), DAOS, Storage Fragmentation Modeling (G/G/c, Fork-Join), I/O Latency Diagnostics &amp; Striping Optimization.",
         "<strong>Infrastructure, Cloud &amp; MLOps:</strong> Red Hat OpenShift, Kubernetes, Apptainer/Singularity, Docker, Spack, Linux/UNIX Administration (RHEL 8 in production, CentOS; Rocky Linux 10 for personal use), Bash.",
-        "<strong>HPC Cluster Orchestration:</strong> Slurm, Fujitsu PJM, PBS, MPI (OpenMPI), Topology-Aware Scheduling, NUMA/Socket Pinning, InfiniBand (troubleshooting with ibstat, ibdiagnet, iblinkinfo), Tofu Interconnect.",
-        "<strong>Accelerated Computing &amp; AI:</strong> PyTorch, HIP, CUDA, ROCm, GPGPU Parallel Computing, Distributed Training (FSDP, DDP), NVIDIA PhysicsNeMo (CorrDiff), FourCastNet, Kernel Profiling (<code>rocprof</code>, <code>Omnitrace</code>, <code>torch.profiler</code>).",
-        "<strong>Programming &amp; Data:</strong> Python, Modern Fortran, C/C++, SQL (MySQL, PostgreSQL), PHP, Large-Scale Data Analysis &amp; Error Assessment.",
+        "<strong>HPC Cluster Orchestration:</strong> Slurm, Fujitsu PJM, Fujitsu Technical Computing Suite (TCS) scheduler, PBS, MPI (OpenMPI), Topology-Aware Scheduling, NUMA/Socket Pinning, InfiniBand (troubleshooting with ibstat, ibdiagnet, iblinkinfo), Tofu Interconnect.",
+        "<strong>Accelerated Computing &amp; AI:</strong> PyTorch, CUDA, ROCm, GPGPU Parallel Computing, Distributed Training (FSDP, DDP), NVIDIA PhysicsNeMo (CorrDiff), FourCastNet, Kernel Profiling (<code>rocprof</code>, <code>Omnitrace</code>, <code>torch.profiler</code>).",
+        "<strong>Programming &amp; Data:</strong> Python, Modern Fortran, C/C++, SQL (MySQL, PostgreSQL), PHP, Large-Scale Data Analysis &amp; Error Assessment. Weather applications: WRF, GFS, RWRF, WEPS, WISSDOM.",
         "<strong>Compilers &amp; Math Libraries:</strong> GNU compiler toolchain (GCC, gfortran; self-installed), Fujitsu frt, NVHPC (nvfortran), amdflang (ROCm), OpenMP target offload; SSL2, BLAS/LAPACK, FFTW, cuBLAS.",
         "<strong>CPU Performance:</strong> SVE vectorization tuning, assembly inspection, register- and cache-level performance analysis."
       ],
@@ -292,35 +270,33 @@
         "Staff Engineer (HPC) / On-site Team Supervisor | Stationed at CWA",
         "Project Manager",
         "Assistant Researcher",
-        "Support Scientist",
-        "Assistant Scientist",
-        "Assistant Scientist"
+        "Support Scientist"
       ],
       bullets: [
         [
-          "Lead a 4-person on-site maintenance team supporting CWA HPC operations, covering incident response, FEFS/Lustre quota and capacity management, and scheduled maintenance.",
-          "Maintain CWA's 6th-Gen Supercomputing System and its mission-critical SLAs, sustaining <strong>99% operational availability</strong> for national real-time numerical weather prediction.",
-          "Lead development and scaling of distributed AI pipelines for generative downscaling (PhysicsNeMo CorrDiff) and atmospheric foundation models (FourCastNet), achieving <strong>3.8x throughput speedup</strong> and maintaining <strong>&gt;85% multi-GPU scaling efficiency</strong>.",
+          "Operate and maintain CWA's 6th-Gen Supercomputing System (Fujitsu FX1000, A64FX CPU) since Jan 2022, sustaining <strong>99% operational availability</strong> for national real-time numerical weather prediction.",
+          "Supervise and mentor a 4-person on-site HPC team (since May 2026) at the customer site (CWA), covering incident response, FEFS/Lustre quota and capacity management, and scheduled maintenance.",
+          "Automated repeatable cluster health monitoring and analytics procedures on the FX1000 supercomputer, eliminating <strong>80%</strong> of manual overhead while executing resource phased re-entry policies during severe I/O load.",
+          "Developed a multi-agent AI system for HPC / Kubernetes operations, entered in the East Asia Customer Zero Award 2026 organized by Fujitsu.",
+          "Manage the Fuji Cluster, an NVIDIA A100 GPU cluster scheduled with Fujitsu Technical Computing Suite (TCS); administer RHEL 8 production systems and troubleshoot InfiniBand issues using ibstat, ibdiagnet and iblinkinfo.",
+          "Led the build of Spack-stack environments with GCC on the Arm-based FX1000 (A64FX) to install JCSDA's JEDI (mpas-bundle) for CWA, and fixed a large-message MPI allReduce failure.",
           "Diagnosed and eliminated critical I/O latency bottlenecks across petascale Lustre and FEFS environments; developed mathematical queuing models (G/G/c and Fork-Join) for storage fragmentation that recovered throughput by <strong>42%</strong> and cut checkpoint latency by <strong>30%</strong>.",
           "Helped configure static PersistentVolumes backed by WekaFS on Red Hat OpenShift (OCP), enabling containerized workloads to mount the WEKA file system.",
+          "Led international technology transfer with Fujitsu Japan HQ for supercomputer deployment and localization, authoring technical guides and delivering technical training to <strong>60+</strong> engineers.",
           "Optimized mission-critical numerical models (GFS, WRF) through code parallelization and workflow re-engineering, reducing core runtime by <strong>35%</strong> for real-time typhoon forecasting operations.",
-          "Automated cluster health monitoring and analytics on the FX1000 supercomputer, eliminating <strong>80%</strong> of manual overhead while executing resource phased re-entry policies during severe I/O load.",
-          "Led the build of Spack-stack environments with GCC on the Arm-based FX1000 (A64FX) to install JCSDA's JEDI (mpas-bundle) for CWA, and fixed a large-message MPI allReduce failure.",
-          "Led international technology transfer with Fujitsu Japan HQ for supercomputer deployment and localization, authoring comprehensive technical guides and delivering technical training to <strong>60+</strong> engineers.",
-          "Accelerated WISSDOM 9.6.2 with NVHPC 23.1 on two NVIDIA A100 GPUs, reducing wall-clock time by 6.2x."
+          "GPU-accelerated WISSDOM 9.6.2 with NVHPC 23.1 (NVIDIA HPC compilers) on two NVIDIA A100 GPUs (Oct 2026), running <strong>6.2x</strong> faster in wall-clock time than the unoptimized baseline.",
+          "Lead development and scaling of distributed AI pipelines for generative downscaling (PhysicsNeMo CorrDiff) and atmospheric foundation models (FourCastNet), achieving <strong>3.8x throughput speedup</strong> and maintaining <strong>&gt;85% multi-GPU scaling efficiency</strong>."
         ],
         [
           "Contracted to the Central Weather Bureau (CWB), Taiwan."
         ],
         [
+          "Stationed at CWA on NCU-contracted projects, concurrently pursuing Ph.D. studies (2012–2014).",
           "Maintained and optimized the CWA Global Forecast Data Assimilation System and Next-Generation Ensemble Typhoon Prediction System.",
           "Parallelized high-dimensional atmospheric data processing pipelines, optimizing matrix operations, MPI collective communication, and NetCDF/HDF5 I/O routines on distributed clusters."
         ],
         [
-          "Invited to work on-site at NOAA/NCEP/EMC while retaining my National Central University position, focusing on the Global Data Assimilation System (GSI)."
-        ],
-        [
-          "Stationed at CWA on NCU-contracted projects, concurrently pursuing Ph.D. studies (2012–2014)."
+          "Invited to work on-site at NOAA/NCEP/EMC while retaining a National Central University position, focusing on the Global Data Assimilation System (GDAS) and its GSI (Gridpoint Statistical Interpolation) analysis."
         ],
         [
           "<strong>AMD MI300X Porting of GEPS</strong>: Ported CWA's global weather model GEPS (TCo383L72) to 2× AMD Instinct MI300X using the ROCm toolchain (amdflang) and OpenMP target offload; completed a full 24-hour forecast, with results numerically consistent with the CPU reference.",
@@ -343,13 +319,13 @@
     zh: {
       tagline: "富士通 資深工程師 (HPC) 暨駐點團隊 Supervisor｜駐點中央氣象署｜Petascale I/O｜分散式 AI",
       titles: ["專業摘要", "技術技能", "工作經歷", "精選專案與開源貢獻", "專利、發表與榮譽", "學歷"],
-      summary: "具備超過 14 年生產環境經驗的高效能運算與 AI 系統工程師，專長涵蓋頂尖超級運算基礎設施、平行儲存架構與分散式科學 AI 加速。目前帶領臺灣第六代超級電腦（中央氣象署）的系統維運，長期維持 99% 系統可用率。精通極大規模 I/O 與通訊瓶頸診斷（Lustre/FEFS、InfiniBand/Tofu）、異質 GPU/CPU 叢集調度（Slurm、PBS、PJM），以及 CUDA、HIP、C++ 與 Fortran 基礎模型效能調校。",
+      summary: "資深 HPC 與 AI 系統工程師，具備超過 14 年 HPC／氣象超算相關經歷。維運臺灣第六代超級電腦叢集（Fujitsu FX1000、A64FX，中央氣象署），長期維持 99% 系統可用率，並督導與指導 4 人駐點 HPC 團隊（2026 年 5 月起）。實務涵蓋批次管理系統（Slurm、PBS、PJM、Fujitsu TCS）、平行檔案系統（Lustre、FEFS、WekaFS）、InfiniBand/Tofu 的 I/O 與通訊瓶頸，以及在 CPU 與 GPU 系統上執行並加速氣象應用（WRF、GFS、WISSDOM）。開發用於 HPC／Kubernetes 維運的多代理 AI 系統，並自動化重複性的叢集維運工作。",
       skills: [
         "<strong>平行儲存與系統 I/O：</strong> WEKA (WekaFS on Red Hat OpenShift)、Lustre、Fujitsu Exabyte File System（FEFS）、DAOS、儲存碎片模型（G/G/c、Fork-Join）、I/O 延遲診斷與條帶化最佳化。",
         "<strong>基礎設施、雲端與 MLOps：</strong> Red Hat OpenShift、Kubernetes、Apptainer/Singularity、Docker、Spack、Linux/UNIX 管理（正式環境 RHEL 8、CentOS；個人使用 Rocky Linux 10）、Bash。",
-        "<strong>HPC 叢集調度：</strong> Slurm、Fujitsu PJM、PBS、MPI（OpenMPI）、拓撲感知排程、NUMA/Socket 綁定、InfiniBand（以 ibstat、ibdiagnet、iblinkinfo 排除故障）、Tofu 互連。",
-        "<strong>加速運算與 AI：</strong> PyTorch、HIP、CUDA、ROCm、GPGPU 平行運算、分散式訓練（FSDP、DDP）、NVIDIA PhysicsNeMo（CorrDiff）、FourCastNet、核心效能分析（<code>rocprof</code>、<code>Omnitrace</code>、<code>torch.profiler</code>）。",
-        "<strong>程式與資料：</strong> Python、Modern Fortran、C/C++、SQL（MySQL、PostgreSQL）、PHP、大規模資料分析與誤差評估。",
+        "<strong>HPC 叢集調度：</strong> Slurm、Fujitsu PJM、Fujitsu Technical Computing Suite（TCS）排程器、PBS、MPI（OpenMPI）、拓撲感知排程、NUMA/Socket 綁定、InfiniBand（以 ibstat、ibdiagnet、iblinkinfo 排除故障）、Tofu 互連。",
+        "<strong>加速運算與 AI：</strong> PyTorch、CUDA、ROCm、GPGPU 平行運算、分散式訓練（FSDP、DDP）、NVIDIA PhysicsNeMo（CorrDiff）、FourCastNet、核心效能分析（<code>rocprof</code>、<code>Omnitrace</code>、<code>torch.profiler</code>）。",
+        "<strong>程式與資料：</strong> Python、Modern Fortran、C/C++、SQL（MySQL、PostgreSQL）、PHP、大規模資料分析與誤差評估。氣象應用：WRF、GFS、RWRF、WEPS、WISSDOM。",
         "<strong>編譯器與數學函式庫：</strong> GNU 編譯器工具鏈（GCC、gfortran；自行安裝）、Fujitsu frt、NVHPC（nvfortran）、amdflang（ROCm）、OpenMP target offload；SSL2、BLAS/LAPACK、FFTW、cuBLAS。",
         "<strong>CPU 效能：</strong> SVE 向量化調校、組合語言檢視、register 與 cache 層級效能分析。"
       ],
@@ -357,35 +333,33 @@
         "資深工程師 (HPC)／駐點團隊 Supervisor｜駐點中央氣象署",
         "專案經理",
         "助理研究員",
-        "支援科學家",
-        "助理研究員",
-        "助理研究員"
+        "支援科學家"
       ],
       bullets: [
         [
-          "帶領 4 人駐點維運團隊，支援中央氣象署 HPC 作業，涵蓋事件處理、FEFS/Lustre 配額與容量管理，以及定期維護。",
-          "維運中央氣象署第六代超級電腦系統及其關鍵 SLA，為國家即時數值天氣預報維持<strong> 99% 系統可用率</strong>。",
-          "主導開發並擴展生成式降尺度（PhysicsNeMo CorrDiff）與大氣基礎模型（FourCastNet）的分散式 AI 管線，達成<strong> 3.8 倍吞吐量提升</strong>及<strong>超過 85% 多 GPU 擴展效率</strong>。",
+          "自 2022 年 1 月起維運中央氣象署第六代超級電腦系統（Fujitsu FX1000，A64FX CPU），為國家即時數值天氣預報維持<strong> 99% 系統可用率</strong>。",
+          "督導並指導 4 人駐點 HPC 團隊（2026 年 5 月起），駐點於客戶端（中央氣象署），涵蓋事件處理、FEFS/Lustre 配額與容量管理，以及定期維護。",
+          "在 FX1000 超級電腦上自動化可重複的叢集健康監控與分析程序，減少<strong> 80%</strong> 人工作業負擔，並在高 I/O 負載期間執行分階段資源恢復政策。",
+          "開發用於 HPC／Kubernetes 維運的多代理 AI 系統，參加 Fujitsu 舉辦的 2026 年東亞 Customer Zero Award。",
+          "管理 Fuji Cluster（以 Fujitsu Technical Computing Suite（TCS）排程的 NVIDIA A100 GPU 叢集）；管理 RHEL 8 正式環境系統，並使用 ibstat、ibdiagnet 與 iblinkinfo 排除 InfiniBand 問題。",
+          "主導在 Arm 架構的 FX1000（A64FX）上以 GCC 建置 Spack-stack 環境，為中央氣象署安裝 JCSDA 的 JEDI（mpas-bundle），並修正大訊息 MPI allReduce 失敗的問題。",
           "診斷並排除 petascale Lustre 與 FEFS 環境的關鍵 I/O 延遲瓶頸；建立 G/G/c 與 Fork-Join 儲存碎片排隊模型，使吞吐量恢復<strong> 42%</strong>，checkpoint 延遲降低<strong> 30%</strong>。",
           "協助在 Red Hat OpenShift（OCP）上設定以 WekaFS 為後端的靜態 PersistentVolume，讓容器化工作負載可掛載 WEKA 檔案系統。",
+          "帶領與 Fujitsu 日本總部的超級電腦部署及在地化技術移轉，撰寫技術指南並為<strong> 超過 60 位</strong>工程師提供技術培訓。",
           "透過程式平行化與工作流程重構，最佳化 GFS、WRF 等關鍵數值模式，使即時颱風預報作業的核心執行時間降低<strong> 35%</strong>。",
-          "在 FX1000 超級電腦上自動化叢集健康監控與分析，減少<strong> 80%</strong> 人工作業負擔，並在高 I/O 負載期間執行分階段資源恢復政策。",
-          "主導在 Arm 架構的 FX1000（A64FX）上以 GCC 建置 Spack-stack 環境，為中央氣象署安裝 JCSDA 的 JEDI（mpas-bundle），並修正大訊息 MPI allReduce 失敗的問題。",
-          "帶領與 Fujitsu 日本總部的超級電腦部署及在地化技術移轉，撰寫完整技術指南並為<strong> 超過 60 位</strong>工程師提供技術培訓。",
-          "使用 NVHPC 23.1 在兩張 NVIDIA A100 上完成 WISSDOM 9.6.2 GPU 加速，wall-clock 時間縮短 6.2 倍。"
+          "使用 NVHPC 23.1（NVIDIA HPC 編譯器）在兩張 NVIDIA A100 上完成 WISSDOM 9.6.2 GPU 加速（2026 年 10 月），wall-clock 時間比未優化基準版本快 <strong>6.2 倍</strong>。",
+          "主導開發並擴展生成式降尺度（PhysicsNeMo CorrDiff）與大氣基礎模型（FourCastNet）的分散式 AI 管線，達成<strong> 3.8 倍吞吐量提升</strong>及<strong>超過 85% 多 GPU 擴展效率</strong>。"
         ],
         [
           "承接中央氣象局（現中央氣象署）委託計畫。"
         ],
         [
+          "於中央氣象署駐點執行中央大學承接計畫，期間同時攻讀博士班（2012–2014）。",
           "維護並最佳化中央氣象署全球預報資料同化系統與新一代系集颱風預報系統。",
           "平行化高維度大氣資料處理管線，最佳化分散式叢集上的矩陣運算、MPI collective communication 及 NetCDF/HDF5 I/O。"
         ],
         [
-          "受邀駐點美國 NOAA/NCEP/EMC，期間保留中央大學職位，專注於全球資料同化系統（GSI）。"
-        ],
-        [
-          "於中央氣象署駐點執行中央大學承接計畫，期間同時攻讀博士班（2012–2014）。"
+          "受邀駐點美國 NOAA/NCEP/EMC，期間保留中央大學職位，專注於全球資料同化系統（GDAS）及其 GSI（Gridpoint Statistical Interpolation，格點統計內插）分析。"
         ],
         [
           "<strong>AMD MI300X 上移植 GEPS</strong>：以 ROCm 工具鏈（amdflang）與 OpenMP target offload，將中央氣象署全球模式 GEPS（TCo383L72）移植到 2 張 AMD Instinct MI300X；完成完整 24 小時預報，結果與 CPU 參考結果數值一致。",

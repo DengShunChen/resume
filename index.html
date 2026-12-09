@@ -134,10 +134,12 @@
   <div class="section-title">Technical Skills</div>
   <div class="skills-list">
     <div class="skill-item"><strong>Parallel Storage &amp; Systems I/O:</strong> WEKA (WekaFS on Red Hat OpenShift), Lustre, Fujitsu Exabyte File System (FEFS), DAOS, Storage Fragmentation Modeling (G/G/c, Fork-Join), I/O Latency Diagnostics &amp; Striping Optimization.</div>
-    <div class="skill-item"><strong>Infrastructure, Cloud &amp; MLOps:</strong> Red Hat OpenShift, Kubernetes, Apptainer/Singularity, Docker, Spack, Linux/UNIX Administration (RHEL/CentOS/Rocky), Bash.</div>
-    <div class="skill-item"><strong>HPC Cluster Orchestration:</strong> Slurm, Fujitsu PJM, PBS, MPI (OpenMPI), Topology-Aware Scheduling, NUMA/Socket Pinning, InfiniBand, Tofu Interconnect.</div>
+    <div class="skill-item"><strong>Infrastructure, Cloud &amp; MLOps:</strong> Red Hat OpenShift, Kubernetes, Apptainer/Singularity, Docker, Spack, Linux/UNIX Administration (RHEL 8 in production, CentOS; Rocky Linux 10 for personal use), Bash.</div>
+    <div class="skill-item"><strong>HPC Cluster Orchestration:</strong> Slurm, Fujitsu PJM, PBS, MPI (OpenMPI), Topology-Aware Scheduling, NUMA/Socket Pinning, InfiniBand (troubleshooting with ibstat, ibdiagnet, iblinkinfo), Tofu Interconnect.</div>
     <div class="skill-item"><strong>Accelerated Computing &amp; AI:</strong> PyTorch, HIP, CUDA, ROCm, GPGPU Parallel Computing, Distributed Training (FSDP, DDP), NVIDIA PhysicsNeMo (CorrDiff), FourCastNet, Kernel Profiling (<code>rocprof</code>, <code>Omnitrace</code>, <code>torch.profiler</code>).</div>
     <div class="skill-item"><strong>Programming &amp; Data:</strong> Python, Modern Fortran, C/C++, SQL (MySQL, PostgreSQL), PHP, Large-Scale Data Analysis &amp; Error Assessment.</div>
+    <div class="skill-item"><strong>Compilers &amp; Math Libraries:</strong> GNU compiler toolchain (GCC, gfortran; self-installed), Fujitsu frt, NVHPC (nvfortran), amdflang (ROCm), OpenMP target offload; SSL2, BLAS/LAPACK, FFTW, cuBLAS.</div>
+    <div class="skill-item"><strong>CPU Performance:</strong> SVE vectorization tuning, assembly inspection, register- and cache-level performance analysis.</div>
   </div>
 
   <!-- Professional Experience -->
@@ -160,6 +162,7 @@
       <li>Helped configure static PersistentVolumes backed by WekaFS on Red Hat OpenShift (OCP), enabling containerized workloads to mount the WEKA file system.</li>
       <li>Optimized mission-critical numerical models (GFS, WRF) through code parallelization and workflow re-engineering, reducing core runtime by <strong>35%</strong> for real-time typhoon forecasting operations.</li>
       <li>Automated cluster health monitoring and analytics on the FX1000 supercomputer, eliminating <strong>80%</strong> of manual overhead while executing resource phased re-entry policies during severe I/O load.</li>
+      <li>Led the build of Spack-stack environments with GCC on the Arm-based FX1000 (A64FX) to install JCSDA's JEDI (mpas-bundle) for CWA, and fixed a large-message MPI allReduce failure.</li>
       <li>Led international technology transfer with Fujitsu Japan HQ for supercomputer deployment and localization, authoring comprehensive technical guides and delivering technical training to <strong>60+</strong> engineers.</li>
       <li>Accelerated WISSDOM 9.6.2 with NVHPC 23.1 on two NVIDIA A100 GPUs, reducing wall-clock time by 6.2x.</li>
     </ul>
@@ -204,7 +207,7 @@
       <span class="exp-dates">Mar 2015 – Oct 2015</span>
     </div>
     <ul class="bullet-list">
-      <li>Worked on-site for NOAA/NCEP/EMC, focusing on the Global Data Assimilation System (GSI).</li>
+      <li>Invited to work on-site at NOAA/NCEP/EMC while retaining my National Central University position, focusing on the Global Data Assimilation System (GSI).</li>
     </ul>
   </div>
 
@@ -236,6 +239,8 @@
   <!-- Selected Projects -->
   <div class="section-title">Selected Projects &amp; Open Source</div>
   <ul class="bullet-list">
+    <li><strong>AMD MI300X Porting of GEPS</strong>: Ported CWA's global weather model GEPS (TCo383L72) to 2× AMD Instinct MI300X using the ROCm toolchain (amdflang) and OpenMP target offload; completed a full 24-hour forecast, with results numerically consistent with the CPU reference.</li>
+    <li><strong>AMD ROCm/amdflang Toolchain Issues</strong>: Reported 7 AMD ROCm/amdflang toolchain issues, including 2 silent wrong-result issues, each isolated as a standalone reproducer; AMD confirmed that its newer amdflang (afar 24.3.0) fixed 4 of them.</li>
     <li><strong>Distributed AI Downscaling Pipeline</strong> (github.com/DengShunChen): Implemented scale-out distributed training and inference workflows for generative diffusion models (PhysicsNeMo CorrDiff); engineered asynchronous data pipelines to eliminate GPU starvation.</li>
     <li><strong>Storage Fragmentation Analyzer</strong> (github.com/DengShunChen): Implemented queuing theory algorithms (G/G/c and Fork-Join) to benchmark and mitigate file system fragmentation overhead across parallel storage nodes.</li>
   </ul>
@@ -276,10 +281,12 @@
       summary: "Senior HPC &amp; AI Systems Engineer with 14+ years of production experience across tier-one supercomputing infrastructure, parallel storage architectures, and distributed scientific AI acceleration. Leads system maintenance and operations for Taiwan's 6th-Generation Supercomputing Cluster at the Central Weather Administration (CWA), consistently maintaining 99% operational availability. Expert in diagnosing extreme-scale I/O and communication bottlenecks (Lustre/FEFS, InfiniBand/Tofu), orchestrating heterogeneous GPU/CPU clusters (Slurm, PBS, PJM), and tuning foundation models across CUDA, HIP, C++, and Fortran.",
       skills: [
         "<strong>Parallel Storage &amp; Systems I/O:</strong> WEKA (WekaFS on Red Hat OpenShift), Lustre, Fujitsu Exabyte File System (FEFS), DAOS, Storage Fragmentation Modeling (G/G/c, Fork-Join), I/O Latency Diagnostics &amp; Striping Optimization.",
-        "<strong>Infrastructure, Cloud &amp; MLOps:</strong> Red Hat OpenShift, Kubernetes, Apptainer/Singularity, Docker, Spack, Linux/UNIX Administration (RHEL/CentOS/Rocky), Bash.",
-        "<strong>HPC Cluster Orchestration:</strong> Slurm, Fujitsu PJM, PBS, MPI (OpenMPI), Topology-Aware Scheduling, NUMA/Socket Pinning, InfiniBand, Tofu Interconnect.",
+        "<strong>Infrastructure, Cloud &amp; MLOps:</strong> Red Hat OpenShift, Kubernetes, Apptainer/Singularity, Docker, Spack, Linux/UNIX Administration (RHEL 8 in production, CentOS; Rocky Linux 10 for personal use), Bash.",
+        "<strong>HPC Cluster Orchestration:</strong> Slurm, Fujitsu PJM, PBS, MPI (OpenMPI), Topology-Aware Scheduling, NUMA/Socket Pinning, InfiniBand (troubleshooting with ibstat, ibdiagnet, iblinkinfo), Tofu Interconnect.",
         "<strong>Accelerated Computing &amp; AI:</strong> PyTorch, HIP, CUDA, ROCm, GPGPU Parallel Computing, Distributed Training (FSDP, DDP), NVIDIA PhysicsNeMo (CorrDiff), FourCastNet, Kernel Profiling (<code>rocprof</code>, <code>Omnitrace</code>, <code>torch.profiler</code>).",
-        "<strong>Programming &amp; Data:</strong> Python, Modern Fortran, C/C++, SQL (MySQL, PostgreSQL), PHP, Large-Scale Data Analysis &amp; Error Assessment."
+        "<strong>Programming &amp; Data:</strong> Python, Modern Fortran, C/C++, SQL (MySQL, PostgreSQL), PHP, Large-Scale Data Analysis &amp; Error Assessment.",
+        "<strong>Compilers &amp; Math Libraries:</strong> GNU compiler toolchain (GCC, gfortran; self-installed), Fujitsu frt, NVHPC (nvfortran), amdflang (ROCm), OpenMP target offload; SSL2, BLAS/LAPACK, FFTW, cuBLAS.",
+        "<strong>CPU Performance:</strong> SVE vectorization tuning, assembly inspection, register- and cache-level performance analysis."
       ],
       roles: [
         "Staff Engineer (HPC) / On-site Team Supervisor | Stationed at CWA",
@@ -298,6 +305,7 @@
           "Helped configure static PersistentVolumes backed by WekaFS on Red Hat OpenShift (OCP), enabling containerized workloads to mount the WEKA file system.",
           "Optimized mission-critical numerical models (GFS, WRF) through code parallelization and workflow re-engineering, reducing core runtime by <strong>35%</strong> for real-time typhoon forecasting operations.",
           "Automated cluster health monitoring and analytics on the FX1000 supercomputer, eliminating <strong>80%</strong> of manual overhead while executing resource phased re-entry policies during severe I/O load.",
+          "Led the build of Spack-stack environments with GCC on the Arm-based FX1000 (A64FX) to install JCSDA's JEDI (mpas-bundle) for CWA, and fixed a large-message MPI allReduce failure.",
           "Led international technology transfer with Fujitsu Japan HQ for supercomputer deployment and localization, authoring comprehensive technical guides and delivering technical training to <strong>60+</strong> engineers.",
           "Accelerated WISSDOM 9.6.2 with NVHPC 23.1 on two NVIDIA A100 GPUs, reducing wall-clock time by 6.2x."
         ],
@@ -309,12 +317,14 @@
           "Parallelized high-dimensional atmospheric data processing pipelines, optimizing matrix operations, MPI collective communication, and NetCDF/HDF5 I/O routines on distributed clusters."
         ],
         [
-          "Worked on-site for NOAA/NCEP/EMC, focusing on the Global Data Assimilation System (GSI)."
+          "Invited to work on-site at NOAA/NCEP/EMC while retaining my National Central University position, focusing on the Global Data Assimilation System (GSI)."
         ],
         [
           "Stationed at CWA on NCU-contracted projects, concurrently pursuing Ph.D. studies (2012–2014)."
         ],
         [
+          "<strong>AMD MI300X Porting of GEPS</strong>: Ported CWA's global weather model GEPS (TCo383L72) to 2× AMD Instinct MI300X using the ROCm toolchain (amdflang) and OpenMP target offload; completed a full 24-hour forecast, with results numerically consistent with the CPU reference.",
+          "<strong>AMD ROCm/amdflang Toolchain Issues</strong>: Reported 7 AMD ROCm/amdflang toolchain issues, including 2 silent wrong-result issues, each isolated as a standalone reproducer; AMD confirmed that its newer amdflang (afar 24.3.0) fixed 4 of them.",
           "<strong>Distributed AI Downscaling Pipeline</strong> (github.com/DengShunChen): Implemented scale-out distributed training and inference workflows for generative diffusion models (PhysicsNeMo CorrDiff); engineered asynchronous data pipelines to eliminate GPU starvation.",
           "<strong>Storage Fragmentation Analyzer</strong> (github.com/DengShunChen): Implemented queuing theory algorithms (G/G/c and Fork-Join) to benchmark and mitigate file system fragmentation overhead across parallel storage nodes."
         ],
@@ -336,10 +346,12 @@
       summary: "具備超過 14 年生產環境經驗的高效能運算與 AI 系統工程師，專長涵蓋頂尖超級運算基礎設施、平行儲存架構與分散式科學 AI 加速。目前帶領臺灣第六代超級電腦（中央氣象署）的系統維運，長期維持 99% 系統可用率。精通極大規模 I/O 與通訊瓶頸診斷（Lustre/FEFS、InfiniBand/Tofu）、異質 GPU/CPU 叢集調度（Slurm、PBS、PJM），以及 CUDA、HIP、C++ 與 Fortran 基礎模型效能調校。",
       skills: [
         "<strong>平行儲存與系統 I/O：</strong> WEKA (WekaFS on Red Hat OpenShift)、Lustre、Fujitsu Exabyte File System（FEFS）、DAOS、儲存碎片模型（G/G/c、Fork-Join）、I/O 延遲診斷與條帶化最佳化。",
-        "<strong>基礎設施、雲端與 MLOps：</strong> Red Hat OpenShift、Kubernetes、Apptainer/Singularity、Docker、Spack、Linux/UNIX 管理（RHEL/CentOS/Rocky）、Bash。",
-        "<strong>HPC 叢集調度：</strong> Slurm、Fujitsu PJM、PBS、MPI（OpenMPI）、拓撲感知排程、NUMA/Socket 綁定、InfiniBand、Tofu 互連。",
+        "<strong>基礎設施、雲端與 MLOps：</strong> Red Hat OpenShift、Kubernetes、Apptainer/Singularity、Docker、Spack、Linux/UNIX 管理（正式環境 RHEL 8、CentOS；個人使用 Rocky Linux 10）、Bash。",
+        "<strong>HPC 叢集調度：</strong> Slurm、Fujitsu PJM、PBS、MPI（OpenMPI）、拓撲感知排程、NUMA/Socket 綁定、InfiniBand（以 ibstat、ibdiagnet、iblinkinfo 排除故障）、Tofu 互連。",
         "<strong>加速運算與 AI：</strong> PyTorch、HIP、CUDA、ROCm、GPGPU 平行運算、分散式訓練（FSDP、DDP）、NVIDIA PhysicsNeMo（CorrDiff）、FourCastNet、核心效能分析（<code>rocprof</code>、<code>Omnitrace</code>、<code>torch.profiler</code>）。",
-        "<strong>程式與資料：</strong> Python、Modern Fortran、C/C++、SQL（MySQL、PostgreSQL）、PHP、大規模資料分析與誤差評估。"
+        "<strong>程式與資料：</strong> Python、Modern Fortran、C/C++、SQL（MySQL、PostgreSQL）、PHP、大規模資料分析與誤差評估。",
+        "<strong>編譯器與數學函式庫：</strong> GNU 編譯器工具鏈（GCC、gfortran；自行安裝）、Fujitsu frt、NVHPC（nvfortran）、amdflang（ROCm）、OpenMP target offload；SSL2、BLAS/LAPACK、FFTW、cuBLAS。",
+        "<strong>CPU 效能：</strong> SVE 向量化調校、組合語言檢視、register 與 cache 層級效能分析。"
       ],
       roles: [
         "資深工程師 (HPC)／駐點團隊 Supervisor｜駐點中央氣象署",
@@ -358,6 +370,7 @@
           "協助在 Red Hat OpenShift（OCP）上設定以 WekaFS 為後端的靜態 PersistentVolume，讓容器化工作負載可掛載 WEKA 檔案系統。",
           "透過程式平行化與工作流程重構，最佳化 GFS、WRF 等關鍵數值模式，使即時颱風預報作業的核心執行時間降低<strong> 35%</strong>。",
           "在 FX1000 超級電腦上自動化叢集健康監控與分析，減少<strong> 80%</strong> 人工作業負擔，並在高 I/O 負載期間執行分階段資源恢復政策。",
+          "主導在 Arm 架構的 FX1000（A64FX）上以 GCC 建置 Spack-stack 環境，為中央氣象署安裝 JCSDA 的 JEDI（mpas-bundle），並修正大訊息 MPI allReduce 失敗的問題。",
           "帶領與 Fujitsu 日本總部的超級電腦部署及在地化技術移轉，撰寫完整技術指南並為<strong> 超過 60 位</strong>工程師提供技術培訓。",
           "使用 NVHPC 23.1 在兩張 NVIDIA A100 上完成 WISSDOM 9.6.2 GPU 加速，wall-clock 時間縮短 6.2 倍。"
         ],
@@ -369,12 +382,14 @@
           "平行化高維度大氣資料處理管線，最佳化分散式叢集上的矩陣運算、MPI collective communication 及 NetCDF/HDF5 I/O。"
         ],
         [
-          "駐點美國 NOAA/NCEP/EMC，專注於全球資料同化系統（GSI）。"
+          "受邀駐點美國 NOAA/NCEP/EMC，期間保留中央大學職位，專注於全球資料同化系統（GSI）。"
         ],
         [
           "於中央氣象署駐點執行中央大學承接計畫，期間同時攻讀博士班（2012–2014）。"
         ],
         [
+          "<strong>AMD MI300X 上移植 GEPS</strong>：以 ROCm 工具鏈（amdflang）與 OpenMP target offload，將中央氣象署全球模式 GEPS（TCo383L72）移植到 2 張 AMD Instinct MI300X；完成完整 24 小時預報，結果與 CPU 參考結果數值一致。",
+          "<strong>AMD ROCm/amdflang 工具鏈問題回報</strong>：回報 7 項 AMD ROCm/amdflang 工具鏈問題，其中包含 2 項無警告的錯誤結果問題，每項都整理成獨立的重現程式；AMD 確認其較新的 amdflang（afar 24.3.0）已修正其中 4 項。",
           "<strong>分散式 AI 降尺度管線</strong>（github.com/DengShunChen）：實作 PhysicsNeMo CorrDiff 生成式擴散模型的橫向擴展分散式訓練與推論工作流程；設計非同步資料管線以消除 GPU 閒置。",
           "<strong>儲存碎片分析器</strong>（github.com/DengShunChen）：實作 G/G/c 與 Fork-Join 排隊理論演算法，量測並降低平行儲存節點的檔案系統碎片負擔。"
         ],
